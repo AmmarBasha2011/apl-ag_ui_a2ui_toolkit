@@ -1,20 +1,20 @@
 {
-  "name": "ag_ui_a2ui_toolkit",
-  "package": "ag-ui-a2ui-toolkit",
-  "version": "1.0.0",
-  "title": "مكتبة ag_ui_a2ui_toolkit — مكتبة ag_ui_a2ui_toolkit للغة APL للغة APL",
-  "description": "مكتبة ag_ui_a2ui_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة ag_ui_a2ui_toolkit.",
-  "entry": "ag_ui_a2ui_toolkit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ag-ui-a2ui-toolkit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ag_ui_a2ui_toolkit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ag_ui_a2ui_toolkit"
+ "name": "ag_ui_a2ui_toolkit",
+ "package": "ag-ui-a2ui-toolkit",
+ "version": "1.0.0",
+ "title": "مكتبة ag_ui_a2ui_toolkit للغة APL",
+ "description": "مكتبة ag_ui_a2ui_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة ag_ui_a2ui_toolkit.",
+ "entry": "ag_ui_a2ui_toolkit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ag-ui-a2ui-toolkit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ag_ui_a2ui_toolkit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ag_ui_a2ui_toolkit"
 }
