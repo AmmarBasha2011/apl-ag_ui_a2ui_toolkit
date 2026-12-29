@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة ag_ui_a2ui_toolkit للغة APL
 
 مكتبة ag_ui_a2ui_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ag_ui_a2ui_toolkit`.
